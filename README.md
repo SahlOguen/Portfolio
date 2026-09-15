@@ -1,7 +1,7 @@
 <h1 align="center">👋 Salut, je suis Herminio Romeu</h1>
 
 <p align="center">
-  <b>🛡️ Analyste SOC Junior & Pentester en Cybersécurité</b>
+  <b>🛡️ Consultant - Conferencier & Formateur en Cybersécurité</b>
 </p>
 
 ---
