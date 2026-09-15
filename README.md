@@ -8,7 +8,7 @@
 
 ## 👨‍💻 À propos de moi
 
-Autodidacte passionné par la cybersécurité depuis **2021**, orienté **analyse SOC junior** et **pentest**.  
+Autodidacte passionné par la cybersécurité depuis **2021**, orienté **Consultant** **Conférencier** **& Formateur en Cybersécurité**.  
 Je développe mes compétences à travers des **laboratoires personnels**, des **simulations d’attaques réelles** dans un cadre **légal**, ainsi que la **vulgarisation de la cybersécurité** via YouTube et des lives de sensibilisation sur TikTok.
 
 Je m’appuie sur :
