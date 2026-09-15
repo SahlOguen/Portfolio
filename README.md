@@ -27,7 +27,7 @@ Je m’appuie sur :
 
 ## 🧾 Certifications
 
-- ❌ Aucune (en cours de préparation)
+-  Google Certification
 
 ---
 
