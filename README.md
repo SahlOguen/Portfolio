@@ -1,14 +1,14 @@
-<h1 align="center">👋 Salut, je suis Herminio Romeu</h1>
+<h1 align="center">👋 Salut, je suis Hermann Ovounga Matsoumbou</h1>
 
 <p align="center">
-  <b>🛡️ Consultant - Conferencier & Formateur en Cybersécurité</b>
+  <b>🛡️ Spécialiste en Forensique Numérique (DFIR) | Formateur en Cybersécurité | 🎤 Sensibilisation & Prévention des risques numériques | Fondateur de VigiCyberDefense</b>
 </p>
 
 ---
 
 ## 👨‍💻 À propos de moi
 
-Autodidacte passionné par la cybersécurité depuis **2021**, orienté **Consultant** **Conférencier** **& Formateur en Cybersécurité**.  
+Autodidacte passionné par la cybersécurité depuis **2021**, orienté **Forensique Numérique (DFIR)** **Conférencier** **& Formateur en Cybersécurité**.  
 Je développe mes compétences à travers des **laboratoires personnels**, des **simulations d’attaques réelles** dans un cadre **légal**, ainsi que la **vulgarisation de la cybersécurité** via YouTube et des lives de sensibilisation sur TikTok.
 
 Je m’appuie sur :
@@ -43,7 +43,7 @@ Je m’appuie sur :
 
 ### 🔐 Sécurité
 - SOC L1
-- MITM
+-  Forensique Numérique (DFIR)
 - Pentesting
 - Analyse de vulnérabilités
 
